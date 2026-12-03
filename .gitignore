@@ -1,0 +1,4 @@
+data/raw/
+data/monthly.parquet
+__pycache__/
+*.pyc

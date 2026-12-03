@@ -1,0 +1,9 @@
+flowchart LR
+  A["Split events, split-adjusted prices, dividends, profiles (sha256 pinned)"] --> B["Monthly total returns for US operating companies; top 2,000 by liquidity each month"]
+  B --> C["Forward splits 1.5-20 for 1 and reverse splits, Jan 2000 - Oct 2025"]
+  B --> D["Benchmark: same prior-12-month return quintile and liquidity tercile, no split nearby"]
+  C --> E["12-month return after the split minus benchmark; Newey-West across event months"]
+  D --> E
+  C --> F["Calendar-time portfolio of recent splitters vs matched stocks"]
+  E --> G["Verdict: four tests fixed in advance"]
+  F --> G
